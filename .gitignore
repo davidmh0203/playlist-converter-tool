@@ -1,0 +1,27 @@
+# Generated and local-only files
+.DS_Store
+.idea/
+.metadata/
+.settings/
+.gradle/
+.build/
+build/
+dist/
+bin/
+obj/
+out/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.dev.vars
+.wrangler/
+local.properties
+credentials.json
+token.json
+*.db
+*.log

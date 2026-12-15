@@ -1,0 +1,6 @@
+name = "playlist-converter-worker"
+main = "cloudflare-worker/src/index.ts"
+compatibility_date = "2024-02-01"
+
+# Enable Node.js APIs required by Supabase client
+compatibility_flags = ["nodejs_compat"]
